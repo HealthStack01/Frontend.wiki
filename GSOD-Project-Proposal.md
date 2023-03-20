@@ -9,4 +9,12 @@ We are looking for contributors with technical writing skills and an interest in
 
 ## Health Stack Africa Projects
 Our Project repositories are hosted at:
-- 
+- https://github.com/HealthStack01/Frontend
+
+
+## Contact
+Using the element app set the homeserver to healthstackafrica and then join the [aboutcode-org/gsod-season-of-docs](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im) chatroom. Introduce yourself and start the discussion!
+
+Please try asking questions the smart way: http://www.catb.org/~esr/faqs/smart-questions.html
+
+For personal issues, you can contact the primary org admin directly: @mfonn and [simpa@healthstack.africa](mailto:simpa@healthstack.africa)
