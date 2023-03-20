@@ -17,6 +17,6 @@ Using the element app set the homeserver to healthstackafrica and then join the 
 
 Please try asking questions the smart way: http://www.catb.org/~esr/faqs/smart-questions.html
 
-For personal issues, you can contact the primary org admin directly: @mfonn and [simpa@healthstack.africa](mailto:simpa@healthstack.africa)
+For personal issues, you can contact the primary org admin directly: @apmis and [simpa@healthstack.africa](mailto:simpa@healthstack.africa)
 
 ## Technology
