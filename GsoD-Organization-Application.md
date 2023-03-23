@@ -119,9 +119,9 @@ TOTAL |   | 14000.00 |  
 
 ### Additional information
 
-Our mentor has had experience working with an open source project writing testing documentation and using Antora as a publishing tool. The project was done over the course of three months, constant feedback and collaborative efforts from the engineers involved helped this process. They worked collaboratively with remote technical writers and together they completed the project
+Our mentor, [@mfonn](https://github.com/Mfonn) has had experience working with an open source project writing testing documentation and using Antora as a publishing tool. The project was done over the course of three months, constant feedback and collaborative efforts from the engineers involved helped this process. They worked collaboratively with remote technical writers and together they completed the project
 This experience allows them to have a process and know the expectations that will guide the technical writers in a way that will both save a lot of time and make the process less stressful and enjoyable for the technical writers.
 
-Our mentor participated in the Outreachy open source program which allowed them to interact with other open source projects, understand the culture of open source projects and the role a good documentation and active community plays in successful open source projects
+[@mfonn](https://github.com/Mfonn) participated in the Outreachy open source program which allowed them to interact with other open source projects, understand the culture of open source projects and the role a good documentation and active community plays in successful open source projects
 They contribute to Open source projects in their free time and also as an open source advocate especially for Open Science projects.
 This experience allows them to understand the importance of evaluation dates and feedback when working with programs like Google Season of Docs.## ## # 
