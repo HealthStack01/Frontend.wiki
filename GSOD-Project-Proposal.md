@@ -12,17 +12,6 @@ Our Project repositories are hosted at:
 - https://github.com/HealthStack01/Frontend
 
 
-## Contact
-- Use discussions on Github to ask questions
-<!---Using the element app set the homeserver to healthstackafrica and then join the [aboutcode-org/gsod-season-of-docs](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im) chatroom. Introduce yourself and start the discussion!--->
-
-- For a guide on asking questions the smart way, checkout: http://www.catb.org/~esr/faqs/smart-questions.html
-
-For personal issues, you can contact the primary org admin directly: @apmis and [simpa@healthstack.africa](mailto:simpa@healthstack.africa)
-
-## Mentor 
-@mfonn 
-
 ## Technology
 Our Technology Stack Includes
 - React
@@ -56,6 +45,12 @@ TOTAL |   | 14000.00 |  
 
 </div></b>
 
+## Contact
+- Use discussions on Github to ask questions
+<!---Using the element app set the homeserver to healthstackafrica and then join the [aboutcode-org/gsod-season-of-docs](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im) chatroom. Introduce yourself and start the discussion!--->
 
-If you are a Technical Writer and interested to contribute to HealthStack Africa in the Google Season of Docs 2023, you can start working on your proposal and send your proposal by following the [template of writing the statement of interest](https://developers.google.com/season-of-docs/docs/tech-writer-statement) to [mfon@healthstack.africa](mailto:mfon@healthstack.africa), Kindly note that we will be contacting all candidates who have applied via email once the participating organizations for this year's Season of Docs announce.
+- For a guide on asking questions the smart way, checkout: http://www.catb.org/~esr/faqs/smart-questions.html
+
+- If you are a Technical Writer and interested to contribute to HealthStack Africa in the Google Season of Docs 2023, you can start working on your proposal and send your proposal by following the [template of writing the statement of interest](https://developers.google.com/season-of-docs/docs/tech-writer-statement) to [mfon@healthstack.africa](mailto:mfon@healthstack.africa).
+- Kindly note that we will be contacting all candidates who have applied via email once the participating organizations for this year's Season of Docs announce.
 
