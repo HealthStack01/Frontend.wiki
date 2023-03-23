@@ -42,7 +42,7 @@ Ability to understand and navigate basic Python/Django code is a plus.
 
 Some of these skills could be developed during the project with help from your mentors, for candidates with strong writing skills.
 
-## Project Budject
+## Project Budget
 <b style="font-weight:normal;" id="docs-internal-guid-7f54dfe9-7fff-2775-42b1-685039f1110e"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"></p><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Budget item | Amount | Running Total | Notes/justifications
