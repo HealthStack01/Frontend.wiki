@@ -42,3 +42,17 @@ Ability to understand and navigate basic Python/Django code is a plus.
 
 Some of these skills could be developed during the project with help from your mentors, for candidates with strong writing skills.
 
+## Project Budject
+<b style="font-weight:normal;" id="docs-internal-guid-7f54dfe9-7fff-2775-42b1-685039f1110e"><p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"></p><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Budget item | Amount | Running Total | Notes/justifications
+-- | -- | -- | --
+Technical writer create and publish documentation| 5000.00 | 10000.00 | 2 Technical Writers x 5000 each
+Volunteer Stipend | 3000.00 | 13000.00  | Project Administration/ Mentor
+Technical Writer(Volunteers) | 200 | 1000.00 | 5 volunteer stipends x 500 each to encourage community participation
+  |   |   |  
+  |   |   |  
+TOTAL |   | 14000.00 |  
+
+</div></b>
+
