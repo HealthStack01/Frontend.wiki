@@ -13,10 +13,32 @@ Our Project repositories are hosted at:
 
 
 ## Contact
-Using the element app set the homeserver to healthstackafrica and then join the [aboutcode-org/gsod-season-of-docs](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im) chatroom. Introduce yourself and start the discussion!
+- Use discussions on Github to ask questions
+<!---Using the element app set the homeserver to healthstackafrica and then join the [aboutcode-org/gsod-season-of-docs](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im) chatroom. Introduce yourself and start the discussion!--->
 
-Please try asking questions the smart way: http://www.catb.org/~esr/faqs/smart-questions.html
+- For a guide on asking questions the smart way, checkout: http://www.catb.org/~esr/faqs/smart-questions.html
 
 For personal issues, you can contact the primary org admin directly: @apmis and [simpa@healthstack.africa](mailto:simpa@healthstack.africa)
 
+## Mentor 
+@mfonn 
+
 ## Technology
+Our Technology Stack Includes
+- React
+- FeatherJs
+- Python
+- Nodejs
+
+## Skills
+Incoming technical writers will need the following skills:
+
+Basic understanding of a documentation toolchain based on reStructuredText, ReadTheDocs and Git.
+Ability to understand and run programs from the command line in a terminal session.
+Ability to read code written by others
+Ability to run and debug applications using the terminal
+Ability to write technical documentation such as Tutorials, How-To Guides, and API References.
+Ability to understand and navigate basic Python/Django code is a plus.
+
+Some of these skills could be developed during the project with help from your mentors, for candidates with strong writing skills.
+
