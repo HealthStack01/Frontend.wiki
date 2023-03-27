@@ -46,8 +46,7 @@ TOTAL |   | 14000.00 |  
 </div></b>
 
 ## Contact
-- Use discussions on Github to ask questions
-<!---Using the element app set the homeserver to healthstackafrica and then join the [aboutcode-org/gsod-season-of-docs](https://matrix.to/#/#aboutcode-org_gsod-season-of-docs:gitter.im) chatroom. Introduce yourself and start the discussion!--->
+- Using the element app set the homeserver to healthstack_africa and then join the [GSoD23](https://app.element.io/?pk_vid=3f157f5446ab587516795593456a7507#/room/#GSoD23:matrix.org) chatroom. Introduce yourself and start the discussion!
 
 - For a guide on asking questions the smart way, checkout: http://www.catb.org/~esr/faqs/smart-questions.html
 
