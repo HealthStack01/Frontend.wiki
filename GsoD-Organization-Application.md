@@ -105,7 +105,7 @@ Budget item | Amount | Running Total | Notes/justifications
 -- | -- | -- | --
 Technical writer create and publish documentation| 5000.00 | 10000.00 | 2 Technical Writers x 5000 each
 Volunteer Stipend | 3000.00 | 13000.00  | Project Administration/ Mentor
-Technical Writer(Volunteers) | 200 | 1000.00 | 5 volunteer stipends x 500 each to encourage community participation
+Technical Writer(Volunteers) | 200 | 1000.00 | 5 volunteer stipends x 200 each to encourage community participation
   |   |   |  
   |   |   |  
 TOTAL |   | 14000.00 |  
