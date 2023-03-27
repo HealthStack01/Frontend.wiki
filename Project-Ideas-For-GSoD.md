@@ -38,7 +38,7 @@ Nice to have: Familiarity with open source projects
 
 
 
-Technical writers interested in working on this project should contact [@mfonn](https://github.com/mfonn). Please include links to your technical writing work or portfolio/résumé/CV.
+Technical writers interested in working on this project should contact [Mfon](mfon@healthstack.africa). Please include links to your technical writing work or portfolio/résumé/CV.
 
 To join our communication channel ...
 
